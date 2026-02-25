@@ -1,0 +1,5 @@
+.venv
+mysql-data
+docker-compose.yaml
+.idea
+src/infrastructure/db/mysql_local.py
